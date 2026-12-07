@@ -1,4 +1,7 @@
 const PRODUCTS = [
+{"language":"DE","group":"Großmama erzählt","asin":"B0HV2V2PV1","title":"Großmama erzählt vom heiligen Nikolaus: Vorlesen, Entdecken und Ausmalen – Eine liebevolle Geschichte über Teilen, Mut und Mitgefühl für Kinder von 4–5 Jahren","cover":"covers/B0HV2V2PV1.webp","url":"https://www.amazon.de/dp/B0HV2V2PV1","status":"LIVE","comingSoon":false},
+{"language":"EN","group":"Grandma Tells","asin":"B0HV2WXCZ1","title":"Grandma Tells the Story of Saint Nicholas: Read, Discover, and Color – A Heartwarming Story of Sharing, Courage, and Kindness for Children Ages 4–5","cover":"covers/B0HV2WXCZ1.webp","url":"https://www.amazon.com/dp/B0HV2WXCZ1","status":"LIVE","comingSoon":false},
+
   {"language":"EN","group":"Weihnachtswichtel","asin":"B0HQ535DBR","title":"The Cheerful Adventures of the Christmas Elf: A Cozy Christmas Story & Coloring Book","cover":"covers/elf_book2_en_pending.png","url":"https://www.amazon.com/dp/B0HQ535DBR","status":"LIVE – paperback; KDP screenshot 2026-11-08; USD 10.50","sample":"elf_book2_72_en","comingSoon":false},
 
   {"language":"DE","group":"Weihnachtswichtel","asin":"B0HMYF4WJH","title":"Die fröhlichen Abenteuer des Weihnachtswichtels: 24 neue Weihnachtsgeschichten zum Vorlesen und Ausmalen","cover":"covers/B0HMYF4WJH.webp","url":"https://www.amazon.de/dp/B0HMYF4WJH","status":"KDP live laut Nutzerangabe"},
